@@ -1,0 +1,19 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  font-family: system-ui, sans-serif;
+}
+
+.hint {
+  position: fixed;
+  top: 16px;
+  left: 16px;
+  z-index: 10;
+  margin: 0;
+  padding: 10px 16px;
+  background: #1f6f78;
+  color: #ffffff;
+  border-radius: 8px;
+  font-size: 14px;
+  pointer-events: none;
+}
